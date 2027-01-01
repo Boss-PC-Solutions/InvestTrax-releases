@@ -1,39 +1,38 @@
 # InvestTrax — Releases
 
-Official download location for **InvestTrax**, a Windows desktop portfolio tracker.
+Official download location for **InvestTrax**, a desktop portfolio tracker for Windows and macOS.
 
-This repository hosts **built release binaries only**. The application source code is maintained in a private repository.
+This repository hosts **built release binaries only**. The application source is maintained in a private repository.
 
 ## Download
 
-Grab the latest build from the [**Releases**](https://github.com/rdbossjr/InvestTrax-releases/releases/latest) page.
+### [Download InvestTrax](https://bosspc.com/investtrax/download.html)
 
-Each release includes two options:
+That page always has the newest version, with a button for each computer:
 
-| File | Description |
-|------|-------------|
-| `InvestTrax-vX.Y.Z-win-x64.msi` | Windows Installer — adds InvestTrax to your Start Menu, no admin required |
-| `InvestTrax-vX.Y.Z-win-x64.zip` | Portable — extract anywhere and run directly, no installation needed |
+- **Windows 10 or 11**
+- **Mac with Apple Silicon** (M1 or later)
+- **Mac with an Intel processor**
 
-No .NET runtime installation is required — everything needed to run is bundled in both packages.
+It also has the steps to install it, and the warnings Windows and macOS show the first time. Nothing else needs to be
+installed first.
 
-## Install
+What changed in each version is in the [release notes](https://bosspc.com/investtrax/release-notes.html).
 
-### MSI installer (recommended)
+Looking for an older version? Every one is under
+[Releases](https://github.com/Boss-PC-Solutions/InvestTrax-releases/releases). If a version's files are hidden, click
+**Assets** beneath it.
 
-1. Download `InvestTrax-vX.Y.Z-win-x64.msi` from the latest release.
-2. Run the installer — InvestTrax is added to your Start Menu.
-3. If Windows SmartScreen appears, click **More info → Run anyway** (the app is not yet code-signed).
-4. On first launch the app creates your encrypted database and walks you through setup.
+## About InvestTrax
 
-### Portable ZIP
+InvestTrax keeps track of what you own, lot by lot: what you paid, what it is worth now, the dividends it paid, and the
+gains you will report at tax time.
 
-1. Download `InvestTrax-vX.Y.Z-win-x64.zip` from the latest release.
-2. Extract it to a folder of your choice (e.g. `C:\Tools\InvestTrax\`).
-3. Run `Boss.InvestTrax.exe`.
-4. If Windows SmartScreen appears, click **More info → Run anyway**.
-5. On first launch the app creates your encrypted database and walks you through setup.
+It is free, with every feature included and no account to create. Your portfolio stays on your computer in an encrypted
+database, and InvestTrax never connects to your brokerage.
 
 ## License & Support
 
-Built binaries are provided as-is. For issues or questions, please open an issue on this repository.
+Built binaries are provided as-is. To report a problem or suggest something, use
+[the form in the app](https://bosspc.com/investtrax/docs.html#feedback), or open an issue on this repository. Issues here
+are public, so leave out account numbers and balances.
